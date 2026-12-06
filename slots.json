@@ -1,41 +1,6 @@
 {
-  "updated_at": "2026-12-06 15:31:45 (UTC+8)",
+  "updated_at": "2026-12-07 01:08:43 (UTC+8)",
   "data": [
-    {
-      "date": "2026/12/06",
-      "weekday": "Sun",
-      "courts": [
-        {
-          "name": "羽球場01 近講臺右",
-          "id": "50116",
-          "available_slots": []
-        },
-        {
-          "name": "羽球場02 近講臺中",
-          "id": "50117",
-          "available_slots": []
-        },
-        {
-          "name": "羽球場03 近講臺左",
-          "id": "50118",
-          "available_slots": [
-            "17:00"
-          ]
-        },
-        {
-          "name": "羽球場04 近門口右",
-          "id": "50119",
-          "available_slots": [
-            "17:00"
-          ]
-        },
-        {
-          "name": "羽球場06 近門口左",
-          "id": "50121",
-          "available_slots": []
-        }
-      ]
-    },
     {
       "date": "2026/12/07",
       "weekday": "Mon",
@@ -43,14 +8,14 @@
         {
           "name": "羽球場01 近講臺右",
           "id": "50116",
-          "available_slots": []
+          "available_slots": [
+            "10:00"
+          ]
         },
         {
           "name": "羽球場02 近講臺中",
           "id": "50117",
-          "available_slots": [
-            "15:00"
-          ]
+          "available_slots": []
         },
         {
           "name": "羽球場03 近講臺左",
@@ -62,7 +27,9 @@
           "id": "50119",
           "available_slots": [
             "10:00",
-            "11:00"
+            "11:00",
+            "14:00",
+            "15:00"
           ]
         },
         {
@@ -93,15 +60,12 @@
         {
           "name": "羽球場03 近講臺左",
           "id": "50118",
-          "available_slots": [
-            "13:00"
-          ]
+          "available_slots": []
         },
         {
           "name": "羽球場04 近門口右",
           "id": "50119",
           "available_slots": [
-            "14:00",
             "15:00"
           ]
         },
@@ -216,22 +180,18 @@
           "name": "羽球場01 近講臺右",
           "id": "50116",
           "available_slots": [
-            "12:00",
-            "16:00"
+            "12:00"
           ]
         },
         {
           "name": "羽球場02 近講臺中",
           "id": "50117",
-          "available_slots": [
-            "14:00"
-          ]
+          "available_slots": []
         },
         {
           "name": "羽球場03 近講臺左",
           "id": "50118",
           "available_slots": [
-            "15:00",
             "21:00"
           ]
         },
@@ -239,8 +199,8 @@
           "name": "羽球場04 近門口右",
           "id": "50119",
           "available_slots": [
-            "15:00",
-            "18:00",
+            "10:00",
+            "11:00",
             "21:00"
           ]
         },
@@ -601,6 +561,37 @@
     {
       "date": "2026/12/23",
       "weekday": "Wed",
+      "courts": [
+        {
+          "name": "羽球場01 近講臺右",
+          "id": "50116",
+          "available_slots": []
+        },
+        {
+          "name": "羽球場02 近講臺中",
+          "id": "50117",
+          "available_slots": []
+        },
+        {
+          "name": "羽球場03 近講臺左",
+          "id": "50118",
+          "available_slots": []
+        },
+        {
+          "name": "羽球場04 近門口右",
+          "id": "50119",
+          "available_slots": []
+        },
+        {
+          "name": "羽球場06 近門口左",
+          "id": "50121",
+          "available_slots": []
+        }
+      ]
+    },
+    {
+      "date": "2026/12/24",
+      "weekday": "Thu",
       "courts": [
         {
           "name": "羽球場01 近講臺右",
